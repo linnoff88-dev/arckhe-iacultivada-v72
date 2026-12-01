@@ -15,9 +15,9 @@ for lang in ("en", "es"):
     v["mp4"] = f"{REL}iacultivada-{lang}.mp4"
     v["vtt"] = f"assets/vtt/iacultivada-{lang}.vtt"
     v["duracao"] = DUR[lang]
-    v["pagina"] = f"https://linnoff88-dev.github.io/arckhe-/videos/{lang}/"
+    v["pagina"] = f"https://linnoff88-dev.github.io/arckhe-iacultivada-v72/arckhe-/videos/{lang}/"
     # links de volta para a página do projeto no mesmo idioma (o tradutor nêo mexe em href)
-    proj = "https://linnoff88-dev.github.io/arckhe-/"
+    proj = "https://linnoff88-dev.github.io/arckhe-iacultivada-v72/arckhe-/"
     c["volta"]["href"] = f"{proj}{lang}/"
     c["rodape"] = c["rodape"].replace(f'href="{proj}"', f'href="{proj}{lang}/"')
     f.write_text(json.dumps(c, ensure_ascii=False, indent=2) + "\n")

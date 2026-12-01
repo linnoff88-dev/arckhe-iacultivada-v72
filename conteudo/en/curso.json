@@ -1,21 +1,21 @@
 {
   "id": "iacultivada-v72",
   "lang": "en",
-  "url": "https://linnoff88-dev.github.io/arckhe-/en/",
+  "url": "https://linnoff88-dev.github.io/arckhe-iacultivada-v72/arckhe-/en/",
   "nome": "Cultivated AI",
   "sub": "You don't program it, you cultivate it",
   "volta": {
     "t": "Cultivated AI project page",
-    "href": "https://linnoff88-dev.github.io/arckhe-/en/"
+    "href": "https://linnoff88-dev.github.io/arckhe-iacultivada-v72/arckhe-/en/"
   },
   "lado_card": {
     "rot": "Ready to download",
     "t": "Three kits with the five files",
     "texto": "Personal, Jarvis, and company: agent profile, context, examples, failure log, and review, already structured with a fictional example.",
     "link": "Open the kits",
-    "href": "https://linnoff88-dev.github.io/arckhe-/kits/"
+    "href": "https://linnoff88-dev.github.io/arckhe-iacultivada-v72/arckhe-/kits/"
   },
-  "rodape": "ARCKHÉ AI · open and free content · ARCKHÉ Learning format v7.2 · <a href=\"https://linnoff88-dev.github.io/arckhe-/en/\">Cultivated AI Project</a> · <a href=\"https://github.com/linnoff88-dev/iacultivada\">repository with kits, skills, and packages</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/cursos/328-ia-cultivada-curso-em-8-aulas-faca-o-seu-agente-melhorar-a-cada-semana/\">Full page for this course on ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/aprender-inteligencia-artificial/\">Guide: how to learn artificial intelligence</a>",
+  "rodape": "ARCKHÉ AI · open and free content · ARCKHÉ Learning format v7.2 · <a href=\"https://linnoff88-dev.github.io/arckhe-iacultivada-v72/arckhe-/en/\">Cultivated AI Project</a> · <a href=\"https://github.com/linnoff88-dev/iacultivada\">repository with kits, skills, and packages</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/cursos/328-ia-cultivada-curso-em-8-aulas-faca-o-seu-agente-melhorar-a-cada-semana/\">Full page for this course on ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/aprender-inteligencia-artificial/\">Guide: how to learn artificial intelligence</a>",
   "videos": {
     "iacultivada": {
       "titulo": "Cultivated AI: why your AI keeps making the same mistake",
@@ -23,7 +23,7 @@
       "mp4": "https://github.com/linnoff88-dev/iacultivada/releases/download/video-v2.0.0/iacultivada-en.mp4",
       "vtt": "assets/vtt/iacultivada-en.vtt",
       "poster": "assets/img/iacultivada.jpg",
-      "pagina": "https://linnoff88-dev.github.io/arckhe-/videos/en/"
+      "pagina": "https://linnoff88-dev.github.io/arckhe-iacultivada-v72/arckhe-/videos/en/"
     }
   },
   "inicio": {
@@ -33,7 +33,7 @@
     "cta": "Start with lesson 1",
     "cta2": {
       "t": "Take the maturity assessment",
-      "href": "https://linnoff88-dev.github.io/arckhe-/diagnostico/"
+      "href": "https://linnoff88-dev.github.io/arckhe-iacultivada-v72/arckhe-/diagnostico/"
     },
     "capa_alt": "Cultivated AI: a greenhouse with seedlings growing and threads of digital light at the roots.",
     "numeros": [

@@ -201,7 +201,7 @@
           "id": "e1",
           "titulo": "1 · Diagnóstico de madurez",
           "min": "10 min",
-          "texto": "Abre el <a href=\"https://linnoff88-dev.github.io/arckhe-/diagnostico/\">diagnóstico del proyecto</a> y responde las ocho preguntas pensando en la IA que más usas hoy.",
+          "texto": "Abre el <a href=\"https://linnoff88-dev.github.io/arckhe-iacultivada-v72/arckhe-/diagnostico/\">diagnóstico del proyecto</a> y responde las ocho preguntas pensando en la IA que más usas hoy.",
           "pronto": "anotaste tu puntuación, el punto por donde empezar y qué kit indicó el diagnóstico."
         },
         {
@@ -299,7 +299,7 @@
         },
         {
           "t": "Página del video con capítulos",
-          "href": "https://linnoff88-dev.github.io/arckhe-/videos/",
+          "href": "https://linnoff88-dev.github.io/arckhe-iacultivada-v72/arckhe-/videos/",
           "icone": "video"
         }
       ]

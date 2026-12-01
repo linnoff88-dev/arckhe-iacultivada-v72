@@ -98,7 +98,7 @@
       "links": [
         {"t": "IA Cultivada no seu Jarvis (texto completo)", "href": "https://github.com/linnoff88-dev/iacultivada/blob/main/conteudo/02-jarvis.md", "icone": "arquivo"},
         {"t": "Skills /cultivar e /revisao-semanal", "href": "https://github.com/linnoff88-dev/iacultivada/tree/main/skills", "icone": "terminal"},
-        {"t": "Curso: O seu Jarvis (do chat ao agente)", "href": "https://linnoff88-dev.github.io/arckhe-/", "icone": "robo"}
+        {"t": "Curso: O seu Jarvis (do chat ao agente)", "href": "https://linnoff88-dev.github.io/arckhe-iacultivada-v72/arckhe-/", "icone": "robo"}
       ]
     }
   ]

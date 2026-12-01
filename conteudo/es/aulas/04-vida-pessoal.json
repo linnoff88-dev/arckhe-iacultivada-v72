@@ -169,7 +169,7 @@
           "id": "e1",
           "titulo": "1 · Sobre mí y tres reglas",
           "min": "25 min",
-          "texto": "Escribe SOBRE-MIM.md y REGRAS.md con una sola función. El <a href=\"https://linnoff88-dev.github.io/arckhe-/kits/\">kit personal</a> tiene los archivos con un ejemplo ficticio.",
+          "texto": "Escribe SOBRE-MIM.md y REGRAS.md con una sola función. El <a href=\"https://linnoff88-dev.github.io/arckhe-iacultivada-v72/arckhe-/kits/\">kit personal</a> tiene los archivos con un ejemplo ficticio.",
           "pronto": "el Sobre mí cabe en una página, la función está escrita en una frase y hay exactamente tres reglas."
         },
         {
@@ -263,7 +263,7 @@
         },
         {
           "t": "Kit personal para descargar",
-          "href": "https://linnoff88-dev.github.io/arckhe-/kits/",
+          "href": "https://linnoff88-dev.github.io/arckhe-iacultivada-v72/arckhe-/kits/",
           "icone": "baixar"
         }
       ]
