@@ -4,7 +4,7 @@
 
 [![IA Cultivada](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-iacultivada-v72/)
 
-Versão em curso do projeto [IA Cultivada](https://linnoff88-dev.github.io/arckhe-iacultivada-v72/iacultivada/) ("não se programa, se cultiva"). O projeto original continua no ar com os capítulos, kits, gerador, diagnóstico, skills e o vídeo; este curso organiza o mesmo conteúdo em 8 aulas com diagrama clicável, prática com "pronto quando", teste comentado e um plano datado no fim.
+Versão em curso do projeto [IA Cultivada](https://linnoff88-dev.github.io/arckhe-iacultivada-v72/) ("não se programa, se cultiva"). O projeto original continua no ar com os capítulos, kits, gerador, diagnóstico, skills e o vídeo; este curso organiza o mesmo conteúdo em 8 aulas com diagrama clicável, prática com "pronto quando", teste comentado e um plano datado no fim.
 
 ## As aulas
 
@@ -37,8 +37,8 @@ python3 validar.py --links
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-iacultivada-v72/cursos/328-ia-cultivada-curso-em-8-aulas-faca-o-seu-agente-melhorar-a-cada-semana/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-iacultivada-v72/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-iacultivada-v72/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-iacultivada-v72/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-iacultivada-v72/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-iacultivada-v72/)
 
 Conteúdo educacional aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-iacultivada-v72).
