@@ -41,4 +41,4 @@ python3 validar.py --links
 - [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-iacultivada-v72/)
 - [Todos os cursos](https://linnoff88-dev.github.io/arckhe-iacultivada-v72/)
 
-Conteúdo educacional aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-iacultivada-v72).
+Conteúdo educacional aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-iacultivada-v72/).
